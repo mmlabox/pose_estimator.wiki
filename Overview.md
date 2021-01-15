@@ -1,0 +1,46 @@
+# Pose Estimation
+## 1.1 How to run the app:
+### 1.1.1 Prerequisites:
+- Always AI CLI (For installation, follow instructions in paragraph 2.1)
+- A camera connected to the Raspberry Pi board
+- Intel Neural Compute Stick (NCS) (paragraph 2.2)
+  - Can be ignored, but it will affect the inference time of the pose detection, and the frame rate of the streamer.
+  - You may need to install OpenVINO (paragraph 2.2)
+### 1.1.2 Start the app:
+In the application folder, type in:
+```
+aai app start
+```
+To access the video stream, type in `localhost:5000` in a browser (on your local machine). To access the stream remotely, replace `localhost` with the RPi's IP-address.    
+
+### 1.2 Output: 
+A dataframe, indexed by datetimeindex, with a dictionary composed of **Person [Num]** strings as keys with **Pose** objects as values.
+
+#### Visualization of output as panda dataframe: 
+Time | Person 0 | Person 1 | Person 2 | Person 3 | Person ...
+---- | -------- | -------- | -------- | -------- | --------- |
+Datetime instance | Pose object | Pose object | Pose object | Pose object | Pose object
+
+
+#### Properties of the Pose class object:
+A dictionary of 18 **key_points**, each with an attached **Coordinate(x,y)** object:
+* Nose
+* Neck
+* Right Shoulder
+* Right Elbow
+* Right Wrist
+* Left Shoulder
+* Left Elbow
+* Left Wrist
+* Right Hip
+* Right Knee
+* Right Ankle
+* Left Hip
+* Left Knee
+* Left Ankle 
+* Right Eye
+* Left Eye
+* Right Ear
+* Left Ear
+
+A confidence **score** (float in range [0.0, 1.0])
