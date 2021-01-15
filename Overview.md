@@ -6,8 +6,24 @@
 - Intel Neural Compute Stick (NCS) (paragraph 2.2)
   - Can be ignored, but it will affect the inference time of the pose detection, and the frame rate of the streamer.
   - You may need to install OpenVINO (paragraph 2.2)
-### 1.1.2 Start the app:
-In the application folder, type in:
+### 1.1.2 Install the app:
+```
+git clone https://github.com/mmlabox/pose_estimator
+```
+Log in to your AlwaysAI account:
+```
+aai user login
+```
+In the pose_estimator directory:
+```
+aai app configure
+```
+...to setup   
+
+
+
+### 1.1.3 Start the app:
+In the application directory, type in:
 ```
 aai app start
 ```
