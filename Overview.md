@@ -24,11 +24,12 @@ aai app configure
 aai app install
 ```
 BE AWARE! The "Install python dependencies"-part may take FOREVER, like 40+ mins.
+### 1.1.3 Create a **.env** file and add your credentials
+Create a new file called **.env** in the root directory of the project. Type in your credentials in accordance to the format in the **.env_template** file.
 
 
 
-
-### 1.1.3 Start the app:
+### 1.1.4 Start the app:
 In the application directory, type in:
 ```
 aai app start
