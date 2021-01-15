@@ -36,7 +36,9 @@ aai app start
 ```
 To access the video stream, type in `localhost:5000` in a browser (on your local machine). To access the stream remotely, replace `localhost` with the RPi's IP-address.    
 
-### 1.2 Output: 
+### 1.1.5 Close the app:
+Use **Ctrl + C** in the terminal to close all the threads in a safeish way. The Stop-button in the browser GUI can be used to stop pose detection and connection to the DB. But to stop the main thread, you'll need to use **Ctrl + C**.   
+## 1.2 Output: 
 A dataframe, indexed by datetimeindex, with a dictionary composed of **Person [Num]** strings as keys with **Pose** objects as values.
 
 #### Visualization of output as panda dataframe: 
