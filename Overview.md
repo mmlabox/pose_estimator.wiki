@@ -10,15 +10,16 @@
 ```
 git clone https://github.com/mmlabox/pose_estimator
 ```
-Log in to your AlwaysAI account:
+#### Log in to your AlwaysAI account:
 ```
 aai user login
 ```
-In the pose_estimator directory:
+#### In the pose_estimator directory:
 ```
 aai app configure
 ```
-...to setup   
+...to set up target device and install path. Create a new project if you haven't already.
+#### 
 
 
 
