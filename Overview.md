@@ -19,7 +19,12 @@ aai user login
 aai app configure
 ```
 ...to set up target device and install path. Create a new project if you haven't already.
-#### 
+#### Install to target device
+```
+aai app install
+```
+BE AWARE! The "Install python dependencies"-part may take FOREVER, like 40+ mins.
+
 
 
 
