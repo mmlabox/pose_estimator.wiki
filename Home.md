@@ -8,6 +8,6 @@
 > > 1.1.5 Close the app
 
 > 1.2 Output<br/>
-### 2. Limitations
+### 2. Bugs & Issues
 
 
