@@ -1,4 +1,3 @@
-# Table of content
 ### 1. Overview
 > 1.1 How to run the app
 > > 1.1.1 Prerequisites<br/>
