@@ -17,6 +17,6 @@
 > 3.1 [Download prerequisites](https://github.com/mmlabox/pose_estimator/wiki/3.-Install-OpenVINO-toolkit#31-download-prerequisites)<br/>
 > 3.2 [Download and configure OpenVINO toolkit](https://github.com/mmlabox/pose_estimator/wiki/3.-Install-OpenVINO-toolkit#32-download-and-configure-openvino-toolkit)<br/>
 > 3.3 [Configure USB rules for the Neural Compute Stick](https://github.com/mmlabox/pose_estimator/wiki/3.-Install-OpenVINO-toolkit#33-configure-usb-rules-for-the-neural-compute-stick)<br/>
-> 3.4 [Create an OpenVINO virtual environment (Optional)](https://github.com/mmlabox/pose_estimator/wiki/3.-Install-OpenVINO-toolkit#33-create-an-openvino-virtual-environment-optional)
+> 3.4 [Create an OpenVINO virtual environment (Optional)](https://github.com/mmlabox/pose_estimator/wiki/3.-Install-OpenVINO-toolkit#34-create-an-openvino-virtual-environment-optional)
 ### 4. [Bugs, Issues & Improvements](https://github.com/mmlabox/pose_estimator/wiki/4.-Bugs,-Issues-&-Improvements)
 
